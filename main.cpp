@@ -48,11 +48,29 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 extern "C" int clever_bridge();
-extern "C" void brisk_orbit();
-extern "C" void still_vale();
-extern "C" void quiet_marble();
-extern "C" void radiant_thicket();
+extern "C" void gentle_lantern();
+extern "C" void sable_beacon();
+extern "C" void mellow_vale();
 
 int main() {
     square_value();
@@ -61,9 +79,10 @@ int main() {
     greatest_divisor();
     leading_zeros();
     balanced_sum();
-    brisk_orbit();
-    still_vale();
-    quiet_marble();
-    radiant_thicket();
+    fibonacci_step();
+    gcd_triple();
+    gentle_lantern();
+    sable_beacon();
+    mellow_vale();
     return clever_bridge();
 }
