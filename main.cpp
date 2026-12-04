@@ -34,18 +34,36 @@ void greatest_divisor() {
     (void)a;
 }
 
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int clever_bridge();
-extern "C" void placid_cove();
-extern "C" void frost_willow();
-extern "C" void frost_harbor();
+extern "C" void brisk_orbit();
+extern "C" void still_vale();
+extern "C" void quiet_marble();
+extern "C" void radiant_thicket();
 
 int main() {
     square_value();
     is_prime();
     collect_triples();
     greatest_divisor();
-    placid_cove();
-    frost_willow();
-    frost_harbor();
+    leading_zeros();
+    balanced_sum();
+    brisk_orbit();
+    still_vale();
+    quiet_marble();
+    radiant_thicket();
     return clever_bridge();
 }
